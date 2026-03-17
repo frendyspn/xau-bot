@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "194507185786",
+    "firebase_url": "https://xaubot-4ceaf-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "xaubot-4ceaf",
+    "storage_bucket": "xaubot-4ceaf.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:194507185786:android:22c08ae1ad82ea533825c3",
+        "android_client_info": {
+          "package_name": "com.kitabuatin.kitaquick"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAtnftTwGsSwYZxecGIcS0GBzNahLwD-gM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:194507185786:android:4759c8bde71046013825c3",
+        "android_client_info": {
+          "package_name": "com.xauusddashboard"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAtnftTwGsSwYZxecGIcS0GBzNahLwD-gM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
